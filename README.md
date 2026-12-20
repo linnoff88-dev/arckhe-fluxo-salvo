@@ -49,4 +49,4 @@ Em 20/12/2026, nesta máquina, sete testes passaram. A amostra combinada leu 40 
 - Ignora chamadas falhas. Resultados incertos e operações sem categoria separam a sequência. Se detecta uma reversão bem-sucedida, descarta o turno dela e os turnos de edição anteriores da mesma sessão. Reversões feitas por texto livre ou fora dos registros exigem revisão manual.
 - A prévia e a skill usam descrições fixas em português. Argumentos, caminhos, comandos completos, textos e saídas do histórico ficam fora.
 
-Grátis no [arckhe](https://arckhe), direto na internet.
+Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-fluxo-salvo), direto na internet.
