@@ -27,7 +27,7 @@ fluxo-salvo/
 **Você.** Em uma pasta nova, baixe o leitor e a bancada.
 
 ```bash
-git clone https://github.com/inematds/fluxo-salvo
+git clone https://github.com/linnoff88-dev/arckhe-fluxo-salvo
 cd fluxo-salvo
 python3 -m py_compile fluxo_salvo.py
 ```

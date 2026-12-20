@@ -27,7 +27,7 @@ fluxo-salvo/
 **You.** Download the reader and test fixtures into a new folder.
 
 ```bash
-git clone https://github.com/inematds/fluxo-salvo
+git clone https://github.com/linnoff88-dev/arckhe-fluxo-salvo
 cd fluxo-salvo
 python3 -m py_compile fluxo_salvo.py
 ```

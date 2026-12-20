@@ -2,14 +2,14 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Fluxo salvo](guia/assets/banner-en.jpg)](https://inematds.github.io/fluxo-salvo/guia/en/)
+[![Fluxo salvo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fluxo-salvo/guia/en/)
 
 
 ## What it is
 
 When you ask AI to do the same task again, you can reuse the steps that worked before. Fluxo salvo is a kit for people who use coding agents and want to turn recurring routines into reusable instructions. It reads the logs on your computer, finds sequences that appeared in different sessions, and shows which ones could become skills. You decide whether to save a proposal. All you need is Python 3.10 or later and a folder of logs or the examples included in the kit.
 
-[Guide and Roadmap](https://inematds.github.io/fluxo-salvo/guia/en/) · [Build from Scratch (Playbook)](PLAYBOOK.en.md) · [Kit](fluxo_salvo.py)
+[Guide and Roadmap](https://linnoff88-dev.github.io/arckhe-fluxo-salvo/guia/en/) · [Build from Scratch (Playbook)](PLAYBOOK.en.md) · [Kit](fluxo_salvo.py)
 
 All three views are available. The Roadmap is in the guide, the Playbook explains how to build the project, and the Kit includes the log reader and tests.
 
@@ -25,7 +25,7 @@ You'll need Python 3.10 or later and Git to clone the repository. The kit uses t
 
 | Step | Command | Who |
 |---|---|---|
-| 1. Download | `git clone https://github.com/inematds/fluxo-salvo && cd fluxo-salvo` | You |
+| 1. Download | `git clone https://github.com/linnoff88-dev/arckhe-fluxo-salvo && cd fluxo-salvo` | You |
 | 2. Run the tests | `python3 -m unittest discover -s testes` | Script |
 | 3. Preview the synthetic examples | `python3 fluxo_salvo.py exemplos` | Script |
 | 4. Measure patterns in your logs | `python3 fluxo_salvo.py ~/.claude/projects --limite-arquivos 40 --agregado` | Script |
@@ -49,4 +49,4 @@ On December 20, 2026, seven tests passed on this machine. The combined sample sc
 - Ignores failed calls. Uncertain results and uncategorized operations break the sequence. If the program detects a successful revert, it discards the turn containing the revert and any earlier edit turns in the same session. Reverts made through free-form text or outside the logs require manual review.
 - The preview and the skill use fixed descriptions in Portuguese. They omit arguments, paths, full commands, text, and output from the logs.
 
-Free online at [inema.club](https://inema.club).
+Free online at [arckhe](https://arckhe).

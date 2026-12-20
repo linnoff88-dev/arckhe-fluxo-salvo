@@ -2,14 +2,14 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Fluxo salvo](guia/assets/banner.jpg)](https://inematds.github.io/fluxo-salvo/guia/)
+[![Fluxo salvo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fluxo-salvo/guia/)
 
 
 ## O que é
 
 Você pode aproveitar os passos que já deram certo quando pede a mesma tarefa à IA. O Fluxo salvo é um kit para quem usa agentes de programação e quer transformar rotinas repetidas em instruções reutilizáveis. Ele lê os registros no seu computador, encontra sequências que apareceram em sessões diferentes e mostra o que pode virar uma skill. Você escolhe se quer salvar a proposta. Para usar, basta ter Python 3.10 ou mais recente e uma pasta de registros ou os exemplos do kit.
 
-[Guia e Roadmap](https://inematds.github.io/fluxo-salvo/guia/) · [Construir do zero (Playbook)](PLAYBOOK.md) · [Kit](fluxo_salvo.py)
+[Guia e Roadmap](https://linnoff88-dev.github.io/arckhe-fluxo-salvo/guia/) · [Construir do zero (Playbook)](PLAYBOOK.md) · [Kit](fluxo_salvo.py)
 
 As três visões estão disponíveis. O Roadmap está no guia, o Playbook descreve a construção e o Kit traz o leitor e os testes.
 
@@ -25,7 +25,7 @@ Python 3.10 ou superior e Git para clonar. O kit usa a biblioteca padrão e func
 
 | Passo | Comando | Quem |
 |---|---|---|
-| 1. Baixar | `git clone https://github.com/inematds/fluxo-salvo && cd fluxo-salvo` | Você |
+| 1. Baixar | `git clone https://github.com/linnoff88-dev/arckhe-fluxo-salvo && cd fluxo-salvo` | Você |
 | 2. Conferir | `python3 -m unittest discover -s testes` | Script |
 | 3. Ver a prévia sintética | `python3 fluxo_salvo.py exemplos` | Script |
 | 4. Medir os seus logs | `python3 fluxo_salvo.py ~/.claude/projects --limite-arquivos 40 --agregado` | Script |
@@ -49,4 +49,4 @@ Em 20/12/2026, nesta máquina, sete testes passaram. A amostra combinada leu 40 
 - Ignora chamadas falhas. Resultados incertos e operações sem categoria separam a sequência. Se detecta uma reversão bem-sucedida, descarta o turno dela e os turnos de edição anteriores da mesma sessão. Reversões feitas por texto livre ou fora dos registros exigem revisão manual.
 - A prévia e a skill usam descrições fixas em português. Argumentos, caminhos, comandos completos, textos e saídas do histórico ficam fora.
 
-Grátis no [inema.club](https://inema.club), direto na internet.
+Grátis no [arckhe](https://arckhe), direto na internet.

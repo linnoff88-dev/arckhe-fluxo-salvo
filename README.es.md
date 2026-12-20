@@ -2,14 +2,14 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Flujo guardado](guia/assets/banner-es.jpg)](https://inematds.github.io/fluxo-salvo/guia/es/)
+[![Flujo guardado](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fluxo-salvo/guia/es/)
 
 
 ## Qué es
 
 Puedes reutilizar los pasos que ya funcionaron cuando le pides a la IA que repita una tarea. Flujo guardado es un kit para quienes usan agentes de programación y quieren convertir rutinas repetidas en instrucciones reutilizables. Lee los registros de tu equipo, encuentra secuencias que aparecieron en distintas sesiones y muestra cuáles podrían convertirse en una skill. Tú decides si quieres guardar la propuesta. Para usarlo, basta con tener Python 3.10 o una versión posterior y una carpeta de registros o los ejemplos del kit.
 
-[Guía y hoja de ruta](https://inematds.github.io/fluxo-salvo/guia/es/) · [Construir desde cero (Playbook)](PLAYBOOK.es.md) · [Kit](fluxo_salvo.py)
+[Guía y hoja de ruta](https://linnoff88-dev.github.io/arckhe-fluxo-salvo/guia/es/) · [Construir desde cero (Playbook)](PLAYBOOK.es.md) · [Kit](fluxo_salvo.py)
 
 Las tres perspectivas están disponibles. La guía incluye la hoja de ruta, el Playbook describe cómo construir el proyecto y el Kit incluye el lector y las pruebas.
 
@@ -25,7 +25,7 @@ Necesitas Python 3.10 o una versión posterior y Git para clonar el repositorio.
 
 | Paso | Comando | Quién |
 |---|---|---|
-| 1. Descargar | `git clone https://github.com/inematds/fluxo-salvo && cd fluxo-salvo` | Tú |
+| 1. Descargar | `git clone https://github.com/linnoff88-dev/arckhe-fluxo-salvo && cd fluxo-salvo` | Tú |
 | 2. Ejecutar las pruebas | `python3 -m unittest discover -s testes` | Script |
 | 3. Ver la vista previa con datos sintéticos | `python3 fluxo_salvo.py exemplos` | Script |
 | 4. Medir tus registros | `python3 fluxo_salvo.py ~/.claude/projects --limite-arquivos 40 --agregado` | Script |
@@ -49,4 +49,4 @@ El 20/12/2026, siete pruebas pasaron en este equipo. En la muestra combinada, el
 - Ignora las llamadas fallidas. Los resultados inciertos y las operaciones sin categoría interrumpen la secuencia. Si detecta una reversión exitosa, descarta el turno en que ocurrió y los turnos de edición anteriores de la misma sesión. Las reversiones realizadas mediante texto libre o fuera de los registros requieren revisión manual.
 - La vista previa y la skill usan descripciones fijas en portugués. Se excluyen los argumentos, las rutas, los comandos completos, los textos y las salidas del historial.
 
-Gratis en [inema.club](https://inema.club), directamente en internet.
+Gratis en [arckhe](https://arckhe), directamente en internet.

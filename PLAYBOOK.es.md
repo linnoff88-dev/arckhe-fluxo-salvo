@@ -27,7 +27,7 @@ fluxo-salvo/
 **Tú.** Descarga el lector y el entorno de pruebas en una carpeta nueva.
 
 ```bash
-git clone https://github.com/inematds/fluxo-salvo
+git clone https://github.com/linnoff88-dev/arckhe-fluxo-salvo
 cd fluxo-salvo
 python3 -m py_compile fluxo_salvo.py
 ```
